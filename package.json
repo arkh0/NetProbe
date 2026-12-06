@@ -1,0 +1,11 @@
+{
+  "name": "netprobe-desktop",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "build:frontend": "npm run build --prefix frontend",
+    "build": "npm run build:frontend && cargo build --locked --release --manifest-path src-tauri/Cargo.toml",
+    "build:windows": "npm run build",
+    "test": "npm test --prefix frontend"
+  }
+}
